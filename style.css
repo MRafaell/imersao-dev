@@ -1,0 +1,229 @@
+/* ===== RESET E CONFIGURAÇÕES GLOBAIS ===== */
+
+/* Remove margens e preenchimentos padrão de todos os elementos */
+* {
+    margin: 0;          /* Remove margens padrão do navegador */
+    padding: 0;         /* Remove preenchimentos padrão do navegador */
+    box-sizing: border-box; /* Faz com que padding e border sejam incluídos na largura/altura total */
+}
+
+/* Estiliza o elemento body (corpo principal da página) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Define a família de fontes */
+    line-height: 1.6;   /* Define o espaçamento entre linhas para melhor legibilidade */
+    color: #333;        /* Define a cor do texto como cinza escuro */
+    background-color: #f5f5f5; /* Define cor de fundo da página como cinza claro */
+    min-height: 100vh;  /* Garante que o body ocupe pelo menos toda a altura da tela */
+    display: flex;      /* Ativa o Flexbox para layout */
+    flex-direction: column; /* Organiza os elementos filhos em coluna (header, main, footer) */
+}
+
+/* ===== ESTILOS DO HEADER (CABEÇALHO) ===== */
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Cria gradiente de fundo azul para roxo */
+    color: white;       /* Define cor do texto como branco */
+    padding: 2rem 1rem; /* Adiciona espaçamento interno: 2rem topo/baixo, 1rem laterais */
+    text-align: center; /* Centraliza o texto */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Adiciona sombra sutil abaixo do header */
+}
+
+/* Estiliza o título principal no header */
+header h1 {
+    font-size: 2.5rem;  /* Define tamanho grande da fonte */
+    margin-bottom: 1.5rem; /* Adiciona espaçamento abaixo do título */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* Adiciona sombra ao texto para melhor contraste */
+}
+
+/* Container do campo de busca e botão */
+header div {
+    display: flex;      /* Ativa Flexbox para alinhar input e botão lado a lado */
+    justify-content: center; /* Centraliza os elementos horizontalmente */
+    gap: 10px;          /* Adiciona espaçamento de 10px entre os elementos filhos */
+    max-width: 500px;   /* Define largura máxima do container */
+    margin: 0 auto;     /* Centraliza o container horizontalmente */
+}
+
+/* Estiliza o campo de input de busca */
+header input {
+    flex: 1;            /* Faz o input ocupar todo o espaço disponível restante */
+    padding: 12px 16px; /* Adiciona espaçamento interno confortável */
+    border: none;       /* Remove borda padrão */
+    border-radius: 25px; /* Arredonda as bordas para criar formato "pill" */
+    font-size: 1rem;    /* Define tamanho da fonte */
+    outline: none;      /* Remove contorno padrão do navegador ao focar */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Adiciona sombra sutil */
+}
+
+/* Estiliza o campo de input quando está em foco (selecionado) */
+header input:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3); /* Adiciona sombra azul quando focado */
+}
+
+/* Estiliza o botão de busca */
+header button {
+    padding: 12px 24px; /* Adiciona espaçamento interno confortável */
+    background: #ff6b6b; /* Define cor de fundo vermelha */
+    color: white;       /* Define cor do texto como branco */
+    border: none;       /* Remove borda padrão */
+    border-radius: 25px; /* Arredonda as bordas para combinar com o input */
+    font-size: 1rem;    /* Define tamanho da fonte */
+    font-weight: 600;   /* Define peso da fonte como semi-negrito */
+    cursor: pointer;    /* Muda cursor para "mão" quando passar sobre o botão */
+    transition: all 0.3s ease; /* Adiciona transição suave para todas as propriedades */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Adiciona sombra */
+}
+
+/* Estiliza o botão quando o mouse passa por cima (hover) */
+header button:hover {
+    background: #ff5252; /* Escurece a cor de fundo do botão */
+    transform: translateY(-2px); /* Move o botão 2px para cima */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Aumenta a sombra para efeito de elevação */
+}
+
+/* Estiliza o botão quando está sendo clicado (ativo) */
+header button:active {
+    transform: translateY(0); /* Retorna o botão para posição original */
+}
+
+/* ===== ESTILOS DO MAIN (CONTEÚDO PRINCIPAL) ===== */
+
+main {
+    flex: 1;            /* Faz o main ocupar todo o espaço vertical disponível restante */
+    padding: 2rem 1rem; /* Adiciona espaçamento interno */
+    max-width: 1200px;  /* Define largura máxima para o conteúdo */
+    margin: 0 auto;     /* Centraliza o main horizontalmente */
+    width: 100%;        /* Garante que ocupe 100% da largura disponível */
+}
+
+/* Estiliza a seção de conteúdo */
+section {
+    background: white;  /* Define fundo branco para a seção */
+    border-radius: 10px; /* Arredonda os cantos da seção */
+    padding: 2rem;      /* Adiciona espaçamento interno generoso */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Adiciona sombra sutil */
+    min-height: 300px;  /* Define altura mínima para a seção */
+}
+
+/* ===== ESTILOS DO FOOTER (RODAPÉ) ===== */
+
+footer {
+    background: #2c3e50; /* Define cor de fundo azul escuro */
+    color: white;       /* Define cor do texto como branco */
+    padding: 1.5rem;    /* Adiciona espaçamento interno */
+    text-align: center; /* Centraliza o conteúdo do footer */
+    margin-top: auto;   /* Empurra o footer para a parte inferior da página */
+}
+
+/* Estiliza a lista não ordenada no footer */
+footer ul {
+    list-style: none;   /* Remove os marcadores (bolinhas) da lista */
+    display: flex;      /* Ativa Flexbox para alinhar itens horizontalmente */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    gap: 2rem;          /* Adiciona espaçamento de 2rem entre os itens */
+}
+
+/* Estiliza os links no footer */
+footer a {
+    color: #ecf0f1;    /* Define cor do link como cinza claro */
+    text-decoration: none; /* Remove sublinhado padrão dos links */
+    font-weight: 500;   /* Define peso da fonte como médio */
+    transition: color 0.3s ease; /* Adiciona transição suave apenas para a cor */
+    padding: 5px 10px;  /* Adiciona pequeno espaçamento interno */
+    border-radius: 5px; /* Arredonda levemente as bordas */
+}
+
+/* Estiliza os links quando o mouse passa por cima */
+footer a:hover {
+    color: #3498db;    /* Muda a cor do link para azul */
+    background: rgba(255, 255, 255, 0.1); /* Adiciona fundo semi-transparente */
+}
+
+/* ===== DESIGN RESPONSIVO - TABLETS ===== */
+
+/* Aplica estilos quando a tela tem no máximo 768px de largura (tablets) */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem; /* Reduz o tamanho da fonte do título */
+    }
+    
+    header div {
+        flex-direction: column; /* Muda a direção do flex para coluna (empilha elementos) */
+        gap: 15px;      /* Aumenta o espaçamento entre os elementos */
+    }
+    
+    header input, header button {
+        width: 100%;    /* Faz input e botão ocuparem 100% da largura disponível */
+        border-radius: 8px; /* Reduz o arredondamento das bordas */
+    }
+    
+    main {
+        padding: 1rem;  /* Reduz o espaçamento interno do main */
+    }
+    
+    section {
+        padding: 1.5rem; /* Reduz o espaçamento interno da seção */
+    }
+    
+    footer ul {
+        flex-direction: column; /* Empilha os itens do footer verticalmente */
+        gap: 1rem;      /* Reduz o espaçamento entre os itens */
+    }
+}
+
+/* ===== DESIGN RESPONSIVO - CELULARES ===== */
+
+/* Aplica estilos quando a tela tem no máximo 480px de largura (celulares pequenos) */
+@media (max-width: 480px) {
+    header {
+        padding: 1.5rem 1rem; /* Reduz o espaçamento do header */
+    }
+    
+    header h1 {
+        font-size: 1.8rem; /* Reduz ainda mais o tamanho da fonte do título */
+    }
+    
+    section {
+        padding: 1rem;  /* Reduz ainda mais o espaçamento da seção */
+    }
+}
+
+/* ===== CLASSES ADICIONAIS PARA O CONTEÚDO DINÂMICO ===== */
+
+/* Estiliza a mensagem de boas-vindas */
+.welcome-message {
+    text-align: center; /* Centraliza o texto */
+    padding: 2rem;      /* Adiciona espaçamento interno */
+}
+
+.welcome-message h2 {
+    color: #667eea;     /* Define cor do subtítulo igual ao gradiente do header */
+    margin-bottom: 1rem; /* Adiciona espaçamento abaixo do subtítulo */
+}
+
+.welcome-message p {
+    color: #666;        /* Define cor do parágrafo como cinza médio */
+    font-size: 1.1rem;  /* Aumenta ligeiramente o tamanho da fonte */
+}
+
+/* Estiliza os resultados de busca */
+.search-result {
+    animation: fadeIn 0.5s ease-in; /* Adiciona animação de entrada */
+}
+
+.search-result h2 {
+    color: #2c3e50;     /* Define cor do título dos resultados */
+    margin-bottom: 1rem; /* Adiciona espaçamento abaixo do título */
+}
+
+/* Animação de entrada para os resultados */
+@keyframes fadeIn {
+    from {
+        opacity: 0;     /* Inicia invisível */
+        transform: translateY(10px); /* Inicia ligeiramente deslocado para baixo */
+    }
+    to {
+        opacity: 1;     /* Termina totalmente visível */
+        transform: translateY(0); /* Volta para posição normal */
+    }
+}

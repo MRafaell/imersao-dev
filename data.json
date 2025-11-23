@@ -1,0 +1,50 @@
+[
+    {
+        "titulo": "O Hobbit",
+        "autor": "J.R.R. Tolkien",
+        "ano": 1937,
+        "genero": "Fantasia, Aventura",
+        "descricao" : "um romance de fantasia de J.R.R. Tolkien sobre a jornada do hobbit Bilbo Bolseiro, um pacato morador do Condado, que é levado por um mago e um grupo de anões a uma perigosa aventura para recuperar um tesouro guardado por um dragão.",
+        "link": "https://www.goodreads.com/book/show/5907.The_Hobbit"
+    },
+    {
+        "titulo": "A Ilha do Tesouro",
+        "autor": "Robert Louis Stevenson",
+        "ano": 1883,
+        "genero": "Aventura, Clássico",
+        "descricao" : "uma obra de aventura marítima escrita por Robert Louis Stevenson que narra a jornada do jovem Jim Hawkins em busca de um tesouro pirata.",
+        "link": "https://www.goodreads.com/book/show/295.Treasure_Island"
+    },
+    {
+        "titulo": "Vinte Mil Léguas Submarinas",
+        "autor": "Júlio Verne",
+        "ano": 1870,
+        "genero": "Ficção Científica, Aventura",
+        "descricao": "um clássico de ficção científica de Júlio Verne, publicado em 1870, sobre o professor Aronnax, seu assistente Conseil e o arpoador Ned Land, que são capturados pelo misterioso Capitão Nemo a bordo do submarino Nautilus. ",
+        "link": "https://www.goodreads.com/book/show/335.Twenty_Thousand_Leagues_Under_the_Sea"
+    },
+    {
+        "titulo": "Viagem ao Centro da Terra",
+        "autor": "Júlio Verne",
+        "ano": 1864,
+        "genero": "Ficção Científica, Aventura",
+        "descricao": "clássico da ficção científica de Júlio Verne sobre o geólogo Professor Lidenbrock e seu sobrinho Axel, que decifram um manuscrito antigo e partem da Islândia para uma expedição no interior do planeta. Eles descem pela cratera de um vulcão, enfrentando perigos, descobrindo um mundo subterrâneo com oceanos e criaturas pré-históricas, e vivenciando uma jornada de descobertas e amadurecimento. ",
+        "link": "https://www.goodreads.com/book/show/32829.Journey_to_the_Center_of_the_Earth"
+    },
+    {
+        "titulo": "Robinson Crusoé",
+        "autor": "Daniel Defoe",
+        "ano": 1719,
+        "genero": "Aventura, Clássico",
+        "descricao": "narra a história de um marinheiro que sobrevive a um naufrágio e passa 28 anos em uma ilha deserta, enfrentando a solidão e construindo uma nova vida.",
+        "link": "https://www.goodreads.com/book/show/2956.Robinson_Crusoe"
+    },
+    {
+        "titulo": "As Aventuras de Tom Sawyer",
+        "autor": "Mark Twain",
+        "ano": 1876,
+        "genero": "Aventura, Clássico",
+        "descricao": " narra as travessuras e as aventuras de um garoto órfão chamado Tom Sawyer, que vive com sua tia Polly em uma cidadezinha fictícia às margens do rio Mississippi, nos Estados Unidos.",
+        "link": "https://www.goodreads.com/book/show/17855.The_Adventures_of_Tom_Sawyer"
+    }
+]
